@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "utils-chatgpt",
+  "version": "0.1.3",
+  "description": "Três skills para criação visual, transcrição fiel de documentos e preparação de prompts de Pesquisa Profunda.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Utils",
+        "shortDescription": "Imagem, transcrição e pesquisa",
+        "longDescription": "Use Artista para desenvolver e gerar uma imagem, Escriba para transcrever documentos escaneados e Orientador para preparar prompts de Pesquisa Profunda.",
+        "category": "Productivity",
+        "capabilities": ["Interactive"],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png",
+        "defaultPrompt": [
+          "Use Artista para desenvolver uma ilustração a partir da minha ideia.",
+          "Use Escriba para transcrever fielmente as páginas que eu anexar.",
+          "Use Orientador para transformar meu tema em um prompt de Pesquisa Profunda."
+        ]
+      }
+    }
+  }
+}
